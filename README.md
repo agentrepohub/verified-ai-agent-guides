@@ -2,9 +2,19 @@
 
 Beginner-safe, verified guides to AI agent skills & repos for **Claude Code**, **Codex** and **Antigravity** — real cost, permissions and safety checked before you install.
 
-🌐 Full guides: [agentrepohub.com](https://agentrepohub.com)  ·  🐦 X: [@agentrepohub](https://x.com/agentrepohub)
+🌐 Full guides: [agentrepohub.com](https://agentrepohub.com)  ·  🛠️ Free tools: [agentrepohub.com/tools](https://agentrepohub.com/tools/)  ·  🐦 X: [@agentrepohub](https://x.com/agentrepohub)
 
-## Guides
+## Latest guides
+
+- [Can awesome-design-md Make Your AI Agent Build Brand-Like UI?](https://agentrepohub.com/awesome-design-md-guide/)
+- [Should You Update to Antigravity CLI 1.6.4? Security Fixes Explained](https://agentrepohub.com/antigravity-cli-1-6-4-security-update/)
+- [Can Taste Skill and Humanizer Fix Generic AI Design and Writing?](https://agentrepohub.com/taste-skill-humanizer-guide/)
+- [Is Google's Official Skills Repo Safe? Cost and Install Guide](https://agentrepohub.com/google-skills-official-repo-guide/)
+- [Karpathy Skills vs Ponytail: Which Coding Agent Skill Is Safer for Beginners?](https://agentrepohub.com/karpathy-skills-vs-ponytail/)
+- [ECC Beginner Guide: Safe Install](https://agentrepohub.com/ecc-affaan-m-beginner-guide-safe-install/)
+- [Claude Code /advisor Turning Off Jan 5 + MCP Skills GA: Safety Guide](https://agentrepohub.com/claude-code-advisor-turning-off-jan-5-mcp-skills-ga-safety/)
+
+## Earlier guides (53)
 
 - [How to Use Activepieces: Is It Free and Safe?](https://agentrepohub.com/activepieces-guide/)
 - [Is an AI Automation Agency Worth It? Costs & Reality](https://agentrepohub.com/ai-automation-agency-reality-check/)
@@ -53,9 +63,9 @@ Beginner-safe, verified guides to AI agent skills & repos for **Claude Code**, *
 - [How to Use Postiz: Beginner Setup, Cost & Safety](https://agentrepohub.com/postiz-guide/)
 - [How to Use Sim to Build AI Workflows: Cost & Safety](https://agentrepohub.com/sim-guide/)
 - [How to Use Skyvern: Beginner Setup, Cost & Safety](https://agentrepohub.com/skyvern-guide/)
-- [How to Use Stagehand: Beginner Setup, Cost & Safety](https://agentrepohub.com/stagehand-guide/)
+- [How to Set Up Stagehand: Beginner Setup, Cost & Safety](https://agentrepohub.com/stagehand-guide/)
 - [How to Use Superpowers: Setup, Cost & Is It Safe?](https://agentrepohub.com/superpowers-guide/)
-- [How to Set Up Twenty CRM: Cost & Is It Safe?](https://agentrepohub.com/twenty-crm-guide/)
+- [How to Set Up Twenty CRM: Cost & Is It Safety?](https://agentrepohub.com/twenty-crm-guide/)
 - [How to Install UI UX Pro Max Skill in Claude Code](https://agentrepohub.com/ui-ux-pro-max-guide/)
 - [How to Build a WhatsApp AI Chatbot with n8n](https://agentrepohub.com/whatsapp-ai-chatbot-n8n-automation/)
 - [WhatsApp Cloud API vs Evolution API: Which Is Safer?](https://agentrepohub.com/whatsapp-automation-ban-risk/)
